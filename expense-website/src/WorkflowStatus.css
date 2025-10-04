@@ -1,0 +1,85 @@
+/* Workflow Status Styles for Employee Dashboard */
+.workflow-status-cell {
+  min-width: 200px;
+}
+
+.workflow-status-container {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  min-width: 180px;
+}
+
+.workflow-text {
+  font-size: 12px;
+  font-weight: 500;
+  color: #374151;
+}
+
+.workflow-progress {
+  width: 100%;
+  height: 4px;
+  background-color: #e5e7eb;
+  border-radius: 2px;
+  overflow: hidden;
+}
+
+.progress-bar {
+  height: 100%;
+  background: linear-gradient(90deg, #10b981, #059669);
+  border-radius: 2px;
+  transition: width 0.3s ease;
+}
+
+.workflow-steps {
+  display: flex;
+  gap: 4px;
+  justify-content: flex-start;
+}
+
+.workflow-step {
+  width: 20px;
+  height: 20px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 10px;
+  font-weight: bold;
+  color: white;
+  cursor: help;
+}
+
+.workflow-step.approved {
+  background-color: #10b981;
+}
+
+.workflow-step.pending {
+  background-color: #f59e0b;
+}
+
+.workflow-step.rejected {
+  background-color: #ef4444;
+}
+
+.workflow-step.not-reached {
+  background-color: #d1d5db;
+  color: #6b7280;
+}
+
+/* Responsive adjustments for workflow status */
+@media (max-width: 768px) {
+  .workflow-status-container {
+    min-width: 150px;
+  }
+  
+  .workflow-text {
+    font-size: 11px;
+  }
+  
+  .workflow-step {
+    width: 18px;
+    height: 18px;
+    font-size: 9px;
+  }
+}

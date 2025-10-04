@@ -1,0 +1,7 @@
+.employee-row{display:flex;align-items:center;gap:14px;padding:12px 14px;border-radius:10px;background:rgba(255,255,255,0.03);margin-bottom:8px;cursor:pointer;transition:transform 220ms cubic-bezier(.2,.9,.27,1),box-shadow 220ms}
+.employee-row:hover{transform:translateY(-4px);box-shadow:0 10px 30px rgba(8,6,22,0.5)}
+.employee-avatar{width:44px;height:44px;border-radius:10px;background:linear-gradient(90deg,#5b4bd9,#8ec5ff);display:flex;align-items:center;justify-content:center;color:white;font-weight:700}
+.employee-meta{flex:1}
+.employee-name{font-weight:700}
+.employee-email{font-size:13px;opacity:0.85}
+.employee-role{font-weight:700;color:var(--deep-purple)}

@@ -1,0 +1,9 @@
+.drawer-backdrop{position:fixed;inset:0;background:rgba(0,0,0,0.45);display:flex;align-items:flex-end;justify-content:flex-end;padding:20px}
+.drawer{width:420px;background:linear-gradient(180deg,#0f0c20,#121028);color:white;border-radius:12px;padding:18px;box-shadow:0 30px 80px rgba(0,0,0,0.6)}
+.drawer-close{position:absolute;right:30px;top:26px;background:transparent;border:none;color:white;font-size:18px}
+.drawer-header{display:flex;gap:14px;align-items:center;margin-bottom:12px}
+.drawer-avatar{width:56px;height:56px;border-radius:10px;background:linear-gradient(90deg,#5b4bd9,#8ec5ff);display:flex;align-items:center;justify-content:center;font-weight:800}
+.drawer-body h4{margin-top:12px}
+.drawer-actions{display:flex;gap:10px;margin-top:8px}
+.outline-btn{background:transparent;border:1px solid rgba(255,255,255,0.08);padding:8px 10px;border-radius:8px;color:white}
+.solid-btn{background:#5b4bd9;color:white;padding:8px 10px;border-radius:8px;border:none}

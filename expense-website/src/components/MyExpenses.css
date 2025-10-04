@@ -1,0 +1,14 @@
+.my-expenses .expenses-grid{display:flex;gap:22px}
+.my-expenses .expenses-col{flex:1}
+.expense-submit{background:rgba(255,255,255,0.03);padding:12px;border-radius:10px}
+.expense-submit input,.expense-submit select,.expense-submit textarea{width:100%;margin-bottom:8px;padding:8px;border-radius:6px;border:1px solid rgba(255,255,255,0.06)}
+.expense-list{display:flex;flex-direction:column;gap:8px}
+.expense-row{display:flex;align-items:center;gap:12px;padding:10px;background:rgba(255,255,255,0.03);border-radius:8px}
+.expense-amount{font-weight:800}
+.expense-status{margin-left:auto;font-weight:700}
+.status-pending{color:#f59e0b}
+.status-approved{color:#16a34a}
+.status-rejected{color:#ef4444}
+.expense-drawer-backdrop{position:fixed;inset:0;background:rgba(0,0,0,0.45);display:flex;align-items:center;justify-content:center}
+.expense-drawer{background:#0f0c20;color:white;padding:18px;border-radius:10px;width:520px}
+.drawer-close{position:absolute;right:24px;top:24px}
